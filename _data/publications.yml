@@ -28,6 +28,147 @@
 # `scripts/update_publications_semanticscholar.py` (see README).
 # To stop a paper from coming back after you delete it, add it to publications_exclude.yml.
 
+- title: Mapping distribution of invasive plant species and uncertainty using citizen science, remote sensing, and deep learning
+  authors: Xu Qiang, Lauren E. Gillespie, Jian Xi, Dimitrios Gounaridis, K. Zhu
+  journal: bioRxiv
+  year: 2026
+  url: https://doi.org/10.64898/2026.06.10.731341
+  themes: []
+  suggested_themes:
+  - Environmental Sensing
+  - Interpretable & Reliable AI
+  doi: 10.64898/2026.06.10.731341
+- title: 'Seeing Above and Below the Canopy: Modeling and Interpreting Species Occupancy with Multimodal Habitat Representations'
+  authors: T. Haucke, Lauren Harrell, Yunyi Shen, L. Klein, D. Rolnick, Lauren E. Gillespie, Sara Beery
+  journal: bioRxiv
+  year: 2026
+  url: https://doi.org/10.1101/2025.09.06.674602
+  themes: []
+  suggested_themes:
+  - Computer Vision
+  - Biodiversity Monitoring
+  - Environmental Sensing
+  - Multimodal Modeling
+  - Interpretable & Reliable AI
+  doi: 10.1101/2025.09.06.674602
+- title: Plant traits and associated ecological data from Afromontane grasslands of Maloti-Drakensberg, South Africa
+  authors: A. Halbritter, V. Vandvik, Nicole N. Bison, V. R. Clark, Marcella Cross, M. Greve, J. Kemppinen, N. Kuhn, Brian S. Maitner, S. Michaletz, Jocelyn Navarro, P. Niittynen, P. L. le Roux, J. White, Bezawit Abebe, Nadine Michaela Arzt, L. Baldaszti, Lina Aragón, S. Beale, Kristine Birkeli, Anya P. Courtenay, H. R. Dawson, Liliya Kirilova Draganova, Lauren E. Gillespie, Kaleb A. Goff, Anna Tariro Deirdre Gowera, Axel Gualdoni-Becerra, Onalenna Gwate, L. Hagenberg, Priya Hansda, R. Harris, Joshua S. Lee, M. A. Louw, Aino-Maja Määttänen, Nathan Malamud, Lesego Malekana, Bridgette M. McMillan, Nasser Rabi, Michael Mustri, S. Mekasha, Sara Shemsu Nasir, Francisco Navarro-Rosales, B. Ofosu-bamfo, Akuonani Zakeyo Phiri, E. Rentier, Carmen Vázquez-Ribera, Grecia Rivas, T. W. Satriawan, Imke C. Smit, P. Soremi, Ragnhild Svensen Stokka, J. Šubrt, Jonas Trepel, Jakub D. Wieczorkowski, B. Enquist
+  journal: Scientific Data
+  year: 2025
+  url: https://doi.org/10.1038/s41597-025-06045-x
+  themes: []
+  suggested_themes:
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Environmental Sensing
+  doi: 10.1038/s41597-025-06045-x
+- title: Opening a conversation on responsible environmental data science in the age of large language models
+  authors: R. Oliver, Melissa S. Chapman, Nathan J. Emery, Lauren E. Gillespie, N. Gownaris, S. Leiker, Anna C. Nisi, David Ayers, Ian K. Breckheimer, H. Blondin, Ava M. Hoffman, C. Pagniello, Megan Raisle, Naupaka B. Zimmerman
+  journal: Environmental Data Science
+  year: 2024
+  url: https://doi.org/10.1017/eds.2024.12
+  themes: []
+  suggested_themes: []
+  doi: 10.1017/eds.2024.12
+- title: 'An image is worth a thousand species: mapping plant biodiversity with citizen science, remote sensing, and deep learning'
+  authors: Lauren E. Gillespie, Megan Ruffley, Moisés Expósito-Alonso
+  journal: bioRxiv
+  year: 2023
+  url: https://doi.org/10.1101/2022.08.16.504150
+  themes: []
+  suggested_themes:
+  - Computer Vision
+  - Biodiversity Monitoring
+  - Environmental Sensing
+  doi: 10.1101/2022.08.16.504150
+- title: Leveraging Large (Visual) Language Models for Robot 3D Scene Understanding
+  authors: William Chen, Si-Yi Hu, Rajat Talak, Luca Carlone, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, S. Buch, Dallas Card, R. Castellon, Niladri S. Chatterji, An-Nie Chen, Kathleen A. Creel, J. Davis, Dora Demszky, Chris Donahue, M. Doumbouya, Esin Durmus, Stefano Ermon, J. Etchemendy, Kawin Ethayarajh, Fei-Fei Li, C. Finn, Trevor Gale, Lauren E. Gillespie, Karan Goel, Noah D. Goodman, Shelby Grossman, Neel Guha, Tatsunori B. Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing-Zhi Huang, T. Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Pang Omar Khattab, Wei Koh, Mark S. Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, J. Leskovec, I. Levent, Xiang Lisa, Xuechen Li, Teng-Yuan Li, Majeed Ali, Christopher D Malik, Suvir Mirchan-307
+    dani Manning, E. Mitchell, Zanele Munyikwa, Suraj Nair, A. Narayan, Deepak Narayanan, Benjamin Newman, Allen Nie, Juan Carlos Niebles, H. Nilforoshan, Julian Nyarko, Giray Ogut, L. Orr, Isabel Papadimitriou, J. Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, R. Reich, Hongyu Ren, Frieda Rong, Yusuf H. Roohani, C. Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang, Bo-Han Wu, Jiajun Wu, Yu-Huai Wu, S. Xie, Michihiro Yasunaga, Jia-Xuan You, Matei Zaharia, Michael S. Zhang, Tian-Yi Zhang, Xi-Kun Zhang, Yu-Hui Zhang, Lucia Zheng, Kaitlyn Zhou, Percy Liang
+  journal: Unknown venue
+  year: 2022
+  url: https://www.semanticscholar.org/paper/421d39c33c82ef5ba5d30040798cc86fad17e800
+  themes: []
+  suggested_themes:
+  - Computer Vision
+  - Data-Limited Learning
+- title: 'An image is worth a thousand species: combining neural networks, citizen science, and remote sensing to map biodiversity'
+  authors: Lauren E. Gillespie, Megan Ruffley, Moisés Expósito-Alonso
+  journal: Unknown venue
+  year: 2022
+  url: https://www.semanticscholar.org/paper/e6536f407b9299369df87992bc437aa3395f8dfe
+  themes: []
+  suggested_themes:
+  - Computer Vision
+  - Biodiversity Monitoring
+  - Environmental Sensing
+- title: Elastic Weight Consolidation for Reduction of Catastrophic Forgetting in GPT-2
+  authors: Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, S. Buch, Dallas Card, R. Castellon, Niladri S. Chatterji, Annie Chen, Kathleen A. Creel, J. Davis, Dora Demszky, Chris Donahue, M. Doumbouya, Esin Durmus, Stefano Ermon, J. Etchemendy, Kawin Ethayarajh, Fei-Fei Li, C. Finn, Trevor Gale, Lauren E. Gillespie, Karan Goel, Noah D. Goodman, Shelby Grossman, Neel Guha, Tatsunori B. Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, T. Icard, Saahil Jain, Dan Jurafsky, P. Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Pang Omar Khattab, Wei Koh, Mark S. Krass, Ranjay Kr-303 ishna, Rohith Kuditipudi, Ananya Kumar, Faisal Lad-304 hak, Mi-Na Lee, Tony Lee, J. Leskovec, I. Levent, Xiang Lisa, Xuechen Li, Tengyu Li, Ma Ali, Christopher D Malik, Suvir Mirchan-307 dani Manning, Eric Mitchell, Zanele Munyikwa, Suraj Nair,
+    A. Narayan, Deepak Narayanan, Benjamin Newman, H. Reich, Frieda Ren, Yusuf Rong, Roohani Camilo, J. Ruiz, Christopher Ryan, Dorsa Ré, S. Sadigh, Keshav Sagawa, Andy Santhanam, Krishnan Shih, A. Srinivasan, Rohan Tamkin, Armin W Taori, Florian Thomas, Rose E Tramèr, William Wang, Bo-Han Wang, Jia-Jun Wu, Yuhuai Wu, S. Wu, Michihiro Xie, Jiaxuan Yasunaga, M. You, Michael Zaharia, Tianyi Zhang, Xi-Kun Zhang, Yu-Hui Zhang, Lucia Zhang, Kaitlyn Zheng, Zhou Percy, Liang, M. McCloskey, Neal J. Cohen, Catas-351, G. I. Parisi, Ronald Kemker, Jose L. Part, C. Kanan, Stefan Wermter, Continual, A. Radford, Jeff Wu, R. Child, D. Luan
+  journal: Unknown venue
+  year: 2022
+  url: https://www.semanticscholar.org/paper/6abe237609c14e34be746b3822d663746b95bb07
+  themes: []
+  suggested_themes: []
+- title: Power and limitations of the mutations-area relationship to assess within-species genetic diversity targets for post-2020 Sustainable Development Goals
+  authors: Moisés Expósito-Alonso, J. P. Spence, Megan Ruffley, L. Czech, Mei-Xi Lin, O. Selmoni, Lauren E. Gillespie, Kristy S. Mualim, Shannon Hateley
+  journal: Unknown venue
+  year: 2022
+  url: https://www.semanticscholar.org/paper/e12aff4e28c0dea921b27091365d96eff42bb2bf
+  themes: []
+  suggested_themes: []
+- title: 'S 2 ynRE: Two-stage Self-training with Synthetic data for Low-resource Relation Extraction'
+  authors: Ateret Anaby-Tavor, Boaz Carmeli, Esther Goldbraich, I. Beltagy, Kyle Lo, Arman Cohan, SciB-599, K. Bollacker, Colin Evans, Praveen K. Paritosh, Annie S. Chen, Kathleen A. Creel, J. Davis, Dorottya Demszky, Chris Donahue, M. Doumbouya, Esin Durmus, Stefano Ermon, J. Etchemendy, Kawin Ethayarajh, Fei-Fei Li, C. Finn, Trevor Gale, Lauren E. Gillespie, Karan Goel, Noah D. Goodman, Shelby Grossman, Neel Guha, Tatsunori B. Hashimoto, Peter Henderson, John He-641 witt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, T. Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keel-635, Fereshte Khani, Pang Omar Khattab, Wei Koh, Mark S. Krass, Ranjay Krishna, Rohith Kuditipudi, Tom B. Brown, B. Mann, N. Ryder, M. Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, G. Sastry, A. Askell, S. Agarwal, A. Herbert-Voss, G. Krueger, T. Henighan, R. Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, C. Winter, C. Hesse, Mark Chen, Eric Sigler,
+    Mateusz Litwin, Scott Gray, Benjamin Chess, J. Clark, Christopher Berner, Sam McCandlish, A. Radford, I. Sutskever, D. Amodei, Colin A. Raffel, Noam Shazeer, Adam Roberts, K. Lee, Sharan Narang, Michael Matena, Yanqi, Wei Zhou, J. LiPeter, Liu., Melissa Roemmele, Andrew S. Gordon, Reid Swan-859, Emmanouil George Stoica, Antonios Platanios, Tu Vu, Minh-Thang Luong, Q. Le, Grady Simon, Zi-Rui Wang, Adams Wei Yu, Orhan Firat, Yuan Cao
+  journal: Unknown venue
+  year: 2022
+  url: https://www.semanticscholar.org/paper/36ec62d9631e60a4471adbf5d38b190b5434a9b4
+  themes: []
+  suggested_themes: []
+- title: Genetic diversity loss in the Anthropocene
+  authors: Moisés Expósito-Alonso, T. Booker, L. Czech, T. Fukami, Lauren E. Gillespie, Shannon Hateley, Christopher C. Kyriazis, Patricia L. M. Lang, Laura Leventhal, D. Nogués-Bravo, Veronica Pagowski, Megan Ruffley, J. P. Spence, Sebastian E. Toro Arana, Clemens L. Weiß, Erin K. Zess
+  journal: bioRxiv
+  year: 2021
+  url: https://doi.org/10.1126/science.abn5642
+  themes: []
+  suggested_themes:
+  - Biodiversity Monitoring
+  doi: 10.1126/science.abn5642
+- title: 'An Image is Worth a Thousand Species: Scaling high-resolution plant biodiversity prediction to biome-level using citizen science data and remote sensing imagery'
+  authors: Lauren E. Gillespie, Megan Ruffley, Moisés Expósito-Alonso
+  journal: Biodiversity Information Science and Standards
+  year: 2021
+  url: https://doi.org/10.3897/biss.5.74052
+  themes: []
+  suggested_themes:
+  - Computer Vision
+  - Biodiversity Monitoring
+  - Environmental Sensing
+  doi: 10.3897/biss.5.74052
+- title: On the Opportunities and Risks of Foundation Models
+  authors: Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, S. Buch, Dallas Card, R. Castellon, Niladri S. Chatterji, Annie S. Chen, Kathleen A. Creel, J. Davis, Dora Demszky, Chris Donahue, M. Doumbouya, Esin Durmus, Stefano Ermon, J. Etchemendy, Kawin Ethayarajh, Fei-Fei Li, C. Finn, Trevor Gale, Lauren E. Gillespie, Karan Goel, Noah D. Goodman, Shelby Grossman, Neel Guha, Tatsunori B. Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, T. Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, O. Khattab, Pang Wei Koh, Mark S. Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, J. Leskovec, I. Levent, Xiang Lisa Li, Xuechen Li, Teng-Yu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, E. Mitchell, Zanele Munyikwa, Suraj Nair, A.
+    Narayan, Deepak Narayanan, Benjamin Newman, Allen Nie, Juan Carlos Niebles, H. Nilforoshan, Julian Nyarko, Giray Ogut, L. Orr, Isabel Papadimitriou, J. Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, R. Reich, Hongyu Ren, Frieda Rong, Yusuf H. Roohani, C. Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang, Bo-Han Wu, Jiajun Wu, Yu-Huai Wu, Sang Michael Xie, Michihiro Yasunaga, Jia-Xuan You, M. Zaharia, Michael S. Zhang, Tianyi Zhang, Xikun Zhang, Yuhui Zhang, Lucia Zheng, Kaitlyn Zhou, Percy Liang
+  journal: arXiv.org
+  year: 2021
+  url: https://doi.org/10.48550/arxiv.2108.07258
+  themes: []
+  suggested_themes: []
+  doi: 10.48550/arxiv.2108.07258
+- title: 'The Limiting Dynamics of SGD: Modified Loss, Phase-Space Oscillations, and Anomalous Diffusion'
+  authors: Daniel Kunin, Javier Sagastuy-Breña, Lauren E. Gillespie, Eshed Margalit, Hidenori Tanaka, S. Ganguli, Daniel Yamins
+  journal: Neural Computation
+  year: 2021
+  url: https://doi.org/10.1162/neco_a_01626
+  themes: []
+  suggested_themes: []
+  doi: 10.1162/neco_a_01626
+- title: 'Rethinking the limiting dynamics of SGD: modified loss, phase space oscillations, and anomalous diffusion'
+  authors: Daniel Kunin, Javier Sagastuy-Breña, Lauren E. Gillespie, Eshed Margalit, Hidenori Tanaka, Surya Ganguli, D. Yamins
+  journal: arXiv.org
+  year: 2021
+  url: https://doi.org/10.48550/arxiv.2107.09133
+  themes: []
+  suggested_themes: []
+  doi: 10.48550/arxiv.2107.09133
 - title: Automated mask generation in citizen science smartphone photos and their value for mapping plant species in drone imagery
   authors: Salim Soltani, Lauren E. Gillespie, Moises Exposito-Alonso, O. Ferlian, N. Eisenhauer, Hannes Feilhauer, T. Kattenborn
   journal: Biogeosciences
