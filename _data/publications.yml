@@ -28,6 +28,17 @@
 # `scripts/update_publications_semanticscholar.py` (see README).
 # To stop a paper from coming back after you delete it, add it to publications_exclude.yml.
 
+- title: 'VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys'
+  authors: Lauren E. Gillespie, E. Sierra, Kevin Valencia, Sherrie Wang, Sara Beery
+  journal: arXiv.org
+  year: 2026
+  url: https://doi.org/10.48550/arxiv.2612.40122
+  themes: []
+  suggested_themes:
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Environmental Sensing
+  doi: 10.48550/arxiv.2612.40122
 - title: Mapping distribution of invasive plant species and uncertainty using citizen science, remote sensing, and deep learning
   authors: Xu Qiang, Lauren E. Gillespie, Jian Xi, Dimitrios Gounaridis, K. Zhu
   journal: bioRxiv
